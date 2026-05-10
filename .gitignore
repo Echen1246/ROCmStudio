@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Local config and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.cursor/
+
+# Runtime artifacts
+projects/*
+!projects/.gitkeep
+snapshots/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.zip
+*.tar
+*.tar.gz
+
+# Demo recordings and OS/editor noise
+*.webm
+*.mp4
+openscreen-files.txt
+.DS_Store

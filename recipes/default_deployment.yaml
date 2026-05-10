@@ -1,0 +1,16 @@
+presets:
+  safe:
+    label: Safe
+    max_model_len: 2048
+    gpu_memory_utilization: 0.75
+    max_num_seqs: 16
+  balanced:
+    label: Balanced
+    max_model_len: 4096
+    gpu_memory_utilization: 0.85
+    max_num_seqs: 32
+  fast:
+    label: Fast
+    max_model_len: 2048
+    gpu_memory_utilization: 0.92
+    max_num_seqs: 64

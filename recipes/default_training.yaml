@@ -1,0 +1,36 @@
+presets:
+  quick_demo:
+    label: Quick demo
+    epochs: 1
+    max_seq_length: 1024
+    lora_rank: 8
+    learning_rate: 0.00004
+    train_subset_limit: 500
+  balanced:
+    label: Balanced
+    epochs: 1
+    max_seq_length: 2048
+    lora_rank: 16
+    learning_rate: 0.00004
+    train_subset_limit: 2000
+  higher_quality:
+    label: Higher quality
+    epochs: 2
+    max_seq_length: 2048
+    lora_rank: 32
+    learning_rate: 0.00002
+    train_subset_limit: 5000
+
+base_models:
+  fast_demo:
+    label: Fast demo model
+    description: Best for quick hackathon runs
+    model_id: google/gemma-4-E2B-it
+  balanced_small:
+    label: Balanced small model
+    description: Better quality, still manageable
+    model_id: google/gemma-4-E4B-it
+  advanced:
+    label: Advanced model
+    description: Higher quality, higher memory/time risk
+    model_id: Qwen/Qwen2.5-7B-Instruct
